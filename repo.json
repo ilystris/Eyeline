@@ -1,0 +1,30 @@
+[
+  {
+    "Author": "Shilen",
+    "Name": "Eyeline",
+    "InternalName": "Eyeline",
+    "AssemblyVersion": "0.7.1.0",
+    "Description": "Puts the first-person camera at your character's eyes with your body visible, and turns your character's eyes and head towards where you look.\n\n/eyeline opens the settings.",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "camera",
+      "first person",
+      "immersion"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "First person from your character's own eyes, and your head follows your view.",
+    "AcceptsFeedback": true,
+    "RepoUrl": "https://github.com/ilystris/Eyeline",
+    "IconUrl": "https://raw.githubusercontent.com/ilystris/Eyeline/main/icon.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/ilystris/Eyeline/main/Eyeline-0.7.1.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/ilystris/Eyeline/main/Eyeline-0.7.1.0.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/ilystris/Eyeline/main/Eyeline-0.7.1.0.zip",
+    "LastUpdate": 1798294101,
+    "IsHide": false,
+    "IsTestingExclusive": false
+  }
+]
