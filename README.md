@@ -11,8 +11,6 @@ Your character's eyes and head follow where you look. It also works on mounts.
    `https://raw.githubusercontent.com/ilystris/Eyeline/main/repo.json`
 3. Type `/xlplugins`, search for **Eyeline** and install it.
 
-If you had Eyeline from a zip before, turn it off and take its line out of **Dev Plugin Locations** first.
-
 ## Use
 
 Go into first person as usual, by scrolling all the way in. `/eyeline` opens the settings.
